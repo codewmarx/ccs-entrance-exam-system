@@ -5,27 +5,27 @@ A **web-based entrance exam platform** built for the College of Computer Studies
 This project was developed to make the **student entrance exam process seamless and digital**, reducing the hassle of manual exams for both students and faculty. It allows students to register, take a timed exam, and instantly view results, while providing faculty with a dashboard to manage questions, track performance, and export data.
 
 
-## 🚀 Features
+## Features
 
-### 👨‍🎓 Student
+### Student
 - Registration form (name, LRN, strand, etc.)
 - 10-minute multiple-choice exam with real-time timer & navigation
 - Instant results with **PDF download**
 - Retake prevention (based on unique LRN)
 
-### 🧑‍💼 Admin Dashboard
+### Admin Dashboard
 - **Question Management** – add, edit, delete questions with options
 - **Student Records** – view all takers with score and timestamp, filter by strand
 - **Export Tools** – one-click export to Excel for both questions and records
 
 
-## 🛠️ Tech Stack
+## Tech Stack
 - **PHP** (procedural) + **MySQL/MariaDB**
 - Frontend: **HTML, CSS, JavaScript**
 - Tested on **XAMPP** (PHP 8.x, MariaDB 10.x)
 
 
-## 📂 Project Structure
+## Project Structure
 - `index.php` – Student registration & Admin login
 - `form.php` – Exam UI (questions, timer, submit)
 - `submit-exam.php` – Score calculation & storage
@@ -37,7 +37,7 @@ This project was developed to make the **student entrance exam process seamless 
 - `js/` – client-side scripts (exam & UI logic)
 
 
-## ⚡ Installation (Local / XAMPP)
+## Installation (Local / XAMPP)
 1. Copy this folder to `C:\xampp\htdocs\ccs-exam`
 2. Create the database in phpMyAdmin:
    - DB name: `student_db`
@@ -48,7 +48,7 @@ This project was developed to make the **student entrance exam process seamless 
    - `http://localhost/ccs-exam/index.php`
 
 
-## 🧑‍💻 Usage
+## Usage
 **Student Flow**
 1. Register with unique 12-digit LRN.
 2. Take the timed exam (10 mins).
@@ -60,7 +60,7 @@ This project was developed to make the **student entrance exam process seamless 
 2. Manage questions, filter/view records, export data.
 
 
-## 🔐 Security Notes
+## Security Notes
 - Passwords should be stored using `password_hash` & `password_verify`.
 - Protect admin pages with session checks.
 - Sanitize inputs, enforce validation.
@@ -68,17 +68,17 @@ This project was developed to make the **student entrance exam process seamless 
 
 
 
-## 📊 Database Schema (Simplified)
+## Database Schema (Simplified)
 - `admin (id, username, password)`
 - `admin_quiz (id, question, options, answer, created_at)`
 - `student (id, name, lrn, strand, phone, gender, score, exam_date)`
 
 
 
-## 👥 Team & Contributions
+## Team & Contributions
 This project was built as a **collaborative effort** by CCS students.  
-- Core contributors: [@jersoncaibog](https://github.com/jersoncaibog), [@codewmarx](https://github.com/codewmarx)  
+- Core contributors: [@codewmarx](https://github.com/codewmarx) [@jersoncaibog](https://github.com/jersoncaibog)
 
 
-## ⚖️ License
+## License
 For institutional/academic use within **ESSU-CCS** unless otherwise noted.
